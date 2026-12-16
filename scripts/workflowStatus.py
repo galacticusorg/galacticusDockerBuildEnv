@@ -9,7 +9,7 @@ import urllib.error
 # Report status of GitHub Actions workflows to Slack.
 # Andrew Benson
 
-repo = "galacticus"
+repo = "galacticusDockerBuildEnv"
 
 workflows = [
     {"file": "buildDocker.yml","name": "Builder-Docker"},
